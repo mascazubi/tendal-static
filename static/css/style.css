@@ -1,5 +1,5 @@
 html {
-  scroll-padding-top: 4em;
+  scroll-padding-top: 2em;
   overflow: auto;
   /* fonts */
   --rubik: "Rubik", Helvetica, Arial, sans-serif;
@@ -23,7 +23,7 @@ html {
   --prod-img-size: 250px;
   --prod-shadow-size: -20px -10px 0;
    /* properties */
-  --section-block-spacing: 6em;
+  --section-block-spacing: 4em;
   --flex-gap: 6em;
   --duration: 0.3s;
   --radius:4px;
@@ -77,8 +77,9 @@ a {
   padding: 2px;
 }
 .body-link:hover {
-  text-decoration-color: var(--accent);
-  background-color: var(--accent);
+  text-decoration-color: var(--secondary);
+  background-color: var(--secondary);
+  color: white;
 }
 .body-link-ext:after {
   content: "\2197\FE0E";
@@ -210,6 +211,7 @@ section h2 {
   margin-top: 1em;
   width: 100%;
   padding-top: 3.5em;
+  padding-bottom: 3.5em;
 }
 .hero-content {
   display: flex;
@@ -317,8 +319,9 @@ section h2 {
   margin-bottom: 0;
 }
 /* Products */
+
 .products-style {
-  padding-top: 0;
+  padding-top: 3.5em;
 }
 .product {
   max-width: 85vw;
@@ -346,7 +349,7 @@ img.product-img {
 .product-content > p {
   margin-left: auto;
   margin-right: auto;
-  margin-bottom: 1.5em;
+  margin-bottom: 0;
   text-align: center;
   color: dimgray;
 }
@@ -739,6 +742,7 @@ img.product-img {
   margin-right: auto;
 }
 .qualities {
+  --prod-img-size: 325px;
   position: relative;
 }
 .quality {
@@ -776,7 +780,7 @@ img.product-img {
   margin-bottom: 0;
 }
 .values-layout {
-  max-width: 700px;
+  max-width: 800px;
   width: 90vw;
   margin-inline: auto;
   margin-top: 2em;
@@ -840,6 +844,7 @@ input.accordion:checked + .tab-label::after {
 input.accordion:checked ~ .tab-content {
   max-height: 100vh;
   padding: 1em;
+  margin-bottom: 1em;
 }
 .contact {
   padding-bottom: 1em;
@@ -887,12 +892,12 @@ input.accordion:checked ~ .tab-content {
 .info-item a:first-of-type {
   margin-top: 1em;
 }
-.info-item p {
+.info-item h3 + p {
   width: max-content;
-  margin: 0;
+  margin-top: .75em;
+  margin-bottom: 1em;
 }
 .info-item a {
-  margin-top: -0.2em;
   margin-bottom: 1em;
   background-color: white;
   padding: .8em 3em;
@@ -910,6 +915,8 @@ input.accordion:checked ~ .tab-content {
 .wapp-combo {
   display: flex;
   flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
 }
 .wapp {
   display: inline-block;
@@ -1303,7 +1310,7 @@ footer a {
     padding-inline: 3.5em;
   }
   .values {
-    padding-top: 1em;
+    padding-top: 3.5em;
   }
 }
 @media (min-width: 1380px) {

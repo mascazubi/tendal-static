@@ -56,7 +56,7 @@
         <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0&icon_names=brightness_2,grain,circle_circle,donut_small,category,play_arrow,crop_square" /> -->
         
         <meta name="theme-color" content="#000" />
-        <!-- Apple / Android icons -->
+        <!-- Apple / Android icons                 <li><a href="#servicios">Servicios</a></li>-->
         <link
             rel="apple-touch-icon-precomposed"
             sizes="180x180"
@@ -78,8 +78,8 @@
         <nav>
             <ul>
                 <li><a href="#productos">Productos</a></li>
-                <li><a href="#pedidos">Pedidos</a></li>
                 <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#pedidos">Pedidos</a></li>
                 <li><a href="#calidad">Calidad</a></li>
                 <li><a href="#nosotros">Nosotros</a></li>
                 <li><a href="#contacto">Contacto</a></li>
@@ -138,18 +138,6 @@
                 class="products-style"
                 aria-label="productos"
             >
-                <!-- <nav class="nav-productos">
-                    <ul>
-                        <li><a href="#manzana">Manzana</a></li>
-                        <li><a href="#frutilla">Frutilla</a></li>
-                        <li><a href="#pina">Piña</a></li>
-                        <li><a href="#papaya">Papaya</a></li>
-                        <li><a href="#mango">Mango</a></li>
-                        <li><a href="#pitahaya">Pitahaya</a></li>
-                        <li><a href="#banano">Banano</a></li>
-                        <li><a href="#mandarina">Mandarina</a></li>
-                    </ul>
-                </nav> -->
                 <div class="products-layout">
                     <div class="product" id="manzana">
                         <a href="#modalManzana" class="opciones">
@@ -400,6 +388,57 @@
                             </div>
                         </div>
                     </div>
+                    <div class="product mandarina" id="mandarina">
+                        <a href="#modalMandarina" class="opciones">
+                            <img
+                                src="/static/img/mandarina.jpg.webp"
+                                class="product-img"
+                                alt="mandarina"
+                            />
+                        </a>
+                        <div class="product-content">
+                            <h2>Mandarina</h2>
+                            <!-- <p>
+                                Fruta cultivada en Pimampiro, sin agroquímicos,
+                                deshidratada en rodajas (con semillas), libre de
+                                aditivos o azúcar.
+                            </p> -->
+                            <a href="#modalMandarina" class="opciones btn">
+                                Presentaciones:
+                                <span class="material-symbols-rounded">circle</span>
+                                <span class="material-symbols-rounded">grain</span>
+                            </a>
+                            <div id="modalMandarina" class="">
+                                <div class="items op card">
+                                    <div class="modal-close">
+                                        <a href="#close" class="op-close"></a>
+                                    </div>
+                                    <div class="op-items">
+                                        <div class="op-item">
+                                            <img
+                                                src="/static/img/cortes/mandarina-rebanadas.jpg.webp"
+                                                alt="Mandarina en rebanadas"
+                                                class="op-item-img"
+                                            />
+                                            <p class="op-item-name">
+                                                Mandarina en rodajas
+                                            </p>
+                                        </div>
+                                        <div class="op-item">
+                                            <img
+                                                src="/static/img/cortes/mandarina-polvo.jpg.webp"
+                                                alt="Mandarina en polvo"
+                                                class="op-item-img"
+                                            />
+                                            <p class="op-item-name">
+                                                Mandarina en polvo
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="product pitahaya" id="pitahaya">
                         <a href="#modalPitahaya" class="opciones">
                             <img
@@ -483,87 +522,6 @@
                             </div>
                         </div>
                     </div>
-                    <div class="product mandarina" id="mandarina">
-                        <a href="#modalMandarina" class="opciones">
-                            <img
-                                src="/static/img/mandarina.jpg.webp"
-                                class="product-img"
-                                alt="mandarina"
-                            />
-                        </a>
-                        <div class="product-content">
-                            <h2>Mandarina</h2>
-                            <!-- <p>
-                                Fruta cultivada en Pimampiro, sin agroquímicos,
-                                deshidratada en rodajas (con semillas), libre de
-                                aditivos o azúcar.
-                            </p> -->
-                            <a href="#modalMandarina" class="opciones btn">
-                                Presentaciones:
-                                <span class="material-symbols-rounded">circle</span>
-                                <span class="material-symbols-rounded">grain</span>
-                            </a>
-                            <div id="modalMandarina" class="">
-                                <div class="items op card">
-                                    <div class="modal-close">
-                                        <a href="#close" class="op-close"></a>
-                                    </div>
-                                    <div class="op-items">
-                                        <div class="op-item">
-                                            <img
-                                                src="/static/img/cortes/mandarina-rebanadas.jpg.webp"
-                                                alt="Mandarina en rebanadas"
-                                                class="op-item-img"
-                                            />
-                                            <p class="op-item-name">
-                                                Mandarina en rodajas
-                                            </p>
-                                        </div>
-                                        <div class="op-item">
-                                            <img
-                                                src="/static/img/cortes/mandarina-polvo.jpg.webp"
-                                                alt="Mandarina en polvo"
-                                                class="op-item-img"
-                                            />
-                                            <p class="op-item-name">
-                                                Mandarina en polvo
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- pedidos -->
-            <section id="pedidos" class="pedidos" aria-label="pedidios">
-                <h2>Pedidos</h2>
-                <div class="pedido-items">
-                    <a href="https://wa.me/5930993625640" target="_blank" rel="no-follow">
-                        <div class="number-block">
-                            <div class="number">
-                                <!-- <span></span> -->
-                                <p>099-362-5640</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="find-us">
-                    <span></span>
-                    <p>Encuentranos en WhatsApp</p>
-                </div>
-                <div class="offer offer-img card">
-                    <div class="offer-content">
-                        <h2>Oferta Especial</h2>
-                        <p>
-                            Ofrecemos a nuestros clientes deshidratar cualquier
-                            hortofrutícola de su interés, sea como producto
-                            final o como insumo de otros productos
-                            agroalimenticios desarrollados o por desarrollar,
-                            bajo condiciones negociadas.
-                        </p>
-                    </div>
                 </div>
             </section>
             <!-- servicios -->
@@ -611,6 +569,36 @@
                             una vez seco, se pueda almacenar y prolongar su vida
                             útil como alimento o materia prima para procesos en
                             la industria alimenticia a nivel comercial.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <!-- pedidos -->
+            <section id="pedidos" class="pedidos" aria-label="pedidios">
+                <h2>Pedidos</h2>
+                <div class="pedido-items">
+                    <a href="https://wa.me/5930993625640" target="_blank" rel="no-follow">
+                        <div class="number-block">
+                            <div class="number">
+                                <!-- <span></span> -->
+                                <p>099-362-5640</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="find-us">
+                    <span></span>
+                    <p>Encuentranos en WhatsApp</p>
+                </div>
+                <div class="offer offer-img card">
+                    <div class="offer-content">
+                        <h2>Oferta Especial</h2>
+                        <p>
+                            Ofrecemos a nuestros clientes deshidratar cualquier
+                            hortofrutícola de su interés, sea como producto
+                            final o como insumo de otros productos
+                            agroalimenticios desarrollados o por desarrollar,
+                            bajo condiciones negociadas.
                         </p>
                     </div>
                 </div>
@@ -945,7 +933,7 @@
                     </p>
                 </a>
                 <p class="copy">
-                    © 2025 <span class="tendal-inline">Tendal</span>
+                    © 2026 <span class="tendal-inline">Tendal</span>
                 </p>
             </div>
         </footer>
