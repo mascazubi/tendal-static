@@ -580,7 +580,7 @@ section.products {
   margin-bottom: 1em;
   img {
     width: 100%;
-    max-width: 450px;
+    max-width: 350px;
     object-fit: cover;
     border-radius: 50em;
     aspect-ratio: 1;
@@ -612,6 +612,7 @@ section.products {
   color: white;
   padding-inline: 1em;
   position: relative;
+  padding-block: var(--space-2xl);
 }
 .services::after {
   content: '';
@@ -980,7 +981,7 @@ footer {
   flex-direction: column;
   gap: var(--space-lg);
   justify-content: center;
-  align-items: start;
+  align-items: center;
 }
 .footer-item.copy {
   justify-content: center;
@@ -1206,6 +1207,9 @@ footer a {
   }
   .story-content {
     padding-inline: 3em;
+  }
+  .footer-item {
+    align-items: start;
   }
 }
 
