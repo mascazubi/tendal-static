@@ -743,7 +743,7 @@ section.products {
   background-repeat: no-repeat;
 }
 .nosotros {
-  background: linear-gradient(#04040441, #000), url(/static/img/sol.webp);
+  background: linear-gradient(to bottom, #0404048f, #040404d9, #000), url(/static/img/sol.webp);
   background-position: bottom center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -752,6 +752,7 @@ section.products {
   align-items: center;
   color: white;
   padding-inline: 1em;
+  padding-block: var(--space-xl);
 }
 .nosotros-layout {
   display: flex;
@@ -764,12 +765,12 @@ section.products {
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
-  text-align: center;
+  text-align: left;
   width: clamp(200px, 100%, 45em);
 }
 @media (width >= 1200px) {
   .nosotros {
-    background: linear-gradient(to left, #0404047a, #000), url(/static/img/sol.webp);
+    background: linear-gradient(to left, #0404047a, #000000a3, #000), url(/static/img/sol.webp);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
