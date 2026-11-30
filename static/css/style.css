@@ -21,7 +21,7 @@ html {
   --blue-alt: #042779;
   --dark-blue-alt: #021e60;
   /* footer */
-  --footer-content-color: white;
+  --footer-content-color: rgb(117, 117, 117);
   /* prod images */
   --prod-img-size: 250px;
   --prod-shadow-size: -20px -10px 0;
@@ -964,7 +964,8 @@ input.accordion:checked ~ .tab-content {
   background-color: white;
 }
 footer {
-  padding-block: var(--space-lg);
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-lg);
   background-color: black;
   color: var(--footer-content-color);
 }
@@ -973,7 +974,7 @@ footer {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: var(--space-md);
+  gap: var(--space-xl);
   padding-inline: 4em;
 }
 .footer-item {
@@ -1017,6 +1018,23 @@ footer {
 }
 footer a {
   line-height: 1;
+  color: white;
+  font-weight: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+  transition: text-decoration-color var(--duration) linear;
+  font-weight: medium;
+}
+.footer-heading {
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+}
+footer a:hover {
+  text-decoration-color: white;
 }
 .wapp,
 .insta {
@@ -1065,7 +1083,7 @@ footer a {
   opacity: 1;
 }
 .copy p {
-  margin-top: 3em;
+  margin-block: 0;
   opacity: 0.5;
 }
 /* Larger than mobile (default point when grid becomes active) */
@@ -1207,6 +1225,9 @@ footer a {
   }
   .story-content {
     padding-inline: 3em;
+  }
+  .footer-heading {
+    text-align: left;
   }
   .footer-item {
     align-items: start;
